@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f3f8f6">
+    <title>Application fee payment | Near Agent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+    <main class="contact-page payment-page">
+        <header class="dashboard-header">
+            <a class="brand" href="contact.html" aria-label="Near Agent contact page">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="m3.5 10 8.5-7 8.5 7v10.5h-17V10Z" />
+                        <path d="M9 20.5v-7h6v7M2 10.5l10-8 10 8" />
+                    </svg>
+                </span>
+                <span>Near<span class="brand-accent">Agent</span></span>
+            </a>
+            <span class="header-label">APPLICATION PAYMENT</span>
+        </header>
+
+        <section class="contact-intro">
+            <p class="eyebrow">Application fee</p>
+            <h1>Payment details</h1>
+            <p>Choose a platform and review the recipient details for your $75 application fee.</p>
+        </section>
+
+        <aside class="preview-notice" aria-label="Payment preview notice">
+            <span class="notice-icon" aria-hidden="true">i</span>
+            <p><strong>Payment instructions only.</strong> No payment is processed on this page. Your details stay in this browser session to prepare the payment summary.</p>
+        </aside>
+
+        <section class="send-card" aria-labelledby="send-title">
+            <div class="send-card-heading">
+                <h2 id="send-title">Send payment</h2>
+                <p>Select a platform</p>
+            </div>
+
+            <div class="platform-grid" role="radiogroup" aria-label="Payment platform">
+                <label class="platform-option">
+                    <input type="radio" name="platform" value="chime" checked>
+                    <span class="platform-option-content">
+                        <span class="platform-symbol bank-symbol" aria-hidden="true">⌂</span>
+                        <span>Chime</span>
+                    </span>
+                </label>
+                <label class="platform-option">
+                    <input type="radio" name="platform" value="cash-app">
+                    <span class="platform-option-content">
+                        <span class="platform-symbol cash-symbol" aria-hidden="true">$</span>
+                        <span>Cash App</span>
+                    </span>
+                </label>
+                <label class="platform-option">
+                    <input type="radio" name="platform" value="paypal">
+                    <span class="platform-option-content">
+                        <span class="platform-symbol paypal-symbol" aria-hidden="true">P</span>
+                        <span>PayPal</span>
+                    </span>
+                </label>
+                <label class="platform-option">
+                    <input id="bitcoin-option" type="radio" name="platform" value="bitcoin">
+                    <span class="platform-option-content">
+                        <span class="platform-symbol bitcoin-symbol" aria-hidden="true">₿</span>
+                        <span>Bitcoin</span>
+                    </span>
+                </label>
+            </div>
+
+            <section class="bitcoin-wallet" id="bitcoin-wallet" aria-labelledby="bitcoin-wallet-title" hidden>
+                <div class="wallet-section-heading">
+                    <div>
+                        <h3 id="bitcoin-wallet-title">Bitcoin wallet address</h3>
+                        <p>Copy this address into your Bitcoin wallet.</p>
+                    </div>
+                    <span class="wallet-network">BITCOIN</span>
+                </div>
+                <div class="wallet-address-row">
+                    <input
+                        id="bitcoin-address"
+                        type="text"
+                        value="16eFPDy8KEKZrHUHsiSaiYfozgU31spPkN"
+                        aria-label="Bitcoin wallet address"
+                        readonly
+                        spellcheck="false"
+                    >
+                    <button class="copy-address-button" id="copy-address-button" type="button">
+                        Copy address
+                    </button>
+                </div>
+                <p class="wallet-warning">Verify the address and network before sending. Bitcoin transfers cannot be reversed.</p>
+                <p class="wallet-copy-feedback" id="wallet-copy-feedback" aria-live="polite"></p>
+            </section>
+
+            <div class="recipient-details">
+                <h3>Recipient details</h3>
+                <div class="payment-fields">
+                    <div class="payment-field">
+                        <label for="recipient-name">Recipient name <span>*</span></label>
+                        <input id="recipient-name" type="text" placeholder="Enter recipient name" autocomplete="off" required>
+                    </div>
+                    <div class="payment-field">
+                        <label for="recipient-email">Email address <span>*</span></label>
+                        <input id="recipient-email" type="email" placeholder="name@example.com" autocomplete="off" required>
+                    </div>
+                    <div class="payment-field">
+                        <label for="recipient-phone">Phone number <span>*</span></label>
+                        <input id="recipient-phone" type="tel" placeholder="+1 (555) 123-4567" autocomplete="off" required>
+                    </div>
+                    <div class="payment-field">
+                        <label for="customer-code">Customer code <span>*</span></label>
+                        <input id="customer-code" type="text" placeholder="Enter customer code" autocomplete="off" required>
+                    </div>
+                </div>
+
+                <div class="payment-field amount-field">
+                    <label for="payment-amount">Amount (USD) <span>*</span></label>
+                    <div class="amount-input">
+                        <span aria-hidden="true">$</span>
+                        <input id="payment-amount" type="text" value="75.00" readonly>
+                    </div>
+                </div>
+
+                <button class="send-payment-button" type="button" disabled>Send $75.00</button>
+                <p class="send-payment-note">Continue to payment instructions. The $75 application fee is the only NearAgent fee shown; no separate transfer fee is added.</p>
+            </div>
+        </section>
+
+        <a class="back-link" href="contact.html"><span aria-hidden="true">←</span> Back to contact and fee details</a>
+        <footer class="contact-footer">NearAgent <span>·</span> Local expertise for wherever life takes you.</footer>
+    </main>
+    <script src="payment.js"></script>
+    <script src="wallet.js"></script>
+     <script src="chat.js"></script>
+</body>
+</html>

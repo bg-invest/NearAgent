@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f3f8f6">
+    <title>Welcome | Near Agent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+    <main class="dashboard-page">
+        <header class="dashboard-header">
+            <a class="brand" href="index.html" aria-label="Near Agent home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="m3.5 10 8.5-7 8.5 7v10.5h-17V10Z" />
+                        <path d="M9 20.5v-7h6v7M2 10.5l10-8 10 8" />
+                    </svg>
+                </span>
+                <span>Near<span class="brand-accent">Agent</span></span>
+            </a>
+            <span class="header-label">YOUR LOCAL PROPERTY GUIDE</span>
+        </header>
+
+        <section class="greeting">
+            <div>
+                <p class="eyebrow">A great move starts close to home</p>
+                <h1>Welcome back, <span id="welcome-name">there</span></h1>
+                <p class="greeting-copy">Let’s find a real estate professional who knows your neighborhood.</p>
+            </div>
+            <span class="greeting-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                    <path d="m6 22 18-15 18 15v20H6V22Z" />
+                    <path d="M18 42V27h12v15M3 23 24 5l21 18" />
+                </svg>
+            </span>
+        </section>
+
+        <section class="feature-card" aria-labelledby="feature-title">
+            <div class="feature-copy">
+                <span class="feature-label">YOUR NEXT MOVE</span>
+                <h2 id="feature-title">The right local expert makes all the difference.</h2>
+                <p>Whether you’re buying, selling, or still exploring, a nearby agent can bring local insight and personal guidance to your search.</p>
+                <a class="feature-link" href="#how-it-works">
+                    See how it works <span aria-hidden="true">↓</span>
+                </a>
+            </div>
+            <div class="feature-art" aria-hidden="true">
+                <div class="sun"></div>
+                <div class="house house-back"></div>
+                <div class="house house-front">
+                    <span class="house-window window-one"></span>
+                    <span class="house-window window-two"></span>
+                    <span class="house-door"></span>
+                </div>
+                <div class="ground"></div>
+            </div>
+        </section>
+
+        <form id="code-form" class="code-card">
+            <label for="customer-code">Have a customer code?</label>
+            <p class="code-description">Enter your code to continue to your agent’s contact options.</p>
+            <input
+                type="text"
+                id="customer-code"
+                placeholder="XXXXX"
+                autocomplete="off"
+                maxlength="80"
+                required
+            >
+            <button id="code-access-button" type="submit" disabled>
+                Contact my agent
+                <span aria-hidden="true">→</span>
+            </button>
+            <p class="form-note">Your code helps your agent identify your enquiry.</p>
+        </form>
+
+        <section class="steps-card" id="how-it-works" aria-labelledby="steps-title">
+            <div class="section-heading">
+                <div>
+                    <h2 id="steps-title">A simpler way to find your agent</h2>
+                    <p>Local expertise, right when you need it.</p>
+                </div>
+                <span class="section-icon" aria-hidden="true">⌖</span>
+            </div>
+            <ol class="steps-list">
+                <li>
+                    <span class="step-number">01</span>
+                    <div>
+                        <h3>Choose your area</h3>
+                        <p>Start with the neighborhood or community that feels like home.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="step-number">02</span>
+                    <div>
+                        <h3>Connect with local expertise</h3>
+                        <p>Find an agent who understands the market and your goals.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="step-number">03</span>
+                    <div>
+                        <h3>Move forward with confidence</h3>
+                        <p>Get personal guidance for the next step in your property journey.</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <footer class="dashboard-footer">
+            <span>NearAgent</span>
+            <span>Local expertise for wherever life takes you.</span>
+        </footer>
+    </main>
+    <script src="welcome.js"></script>
+     <script src="chat.js"></script>
+</body>
+</html>

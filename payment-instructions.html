@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f3f8f6">
+    <title>Payment instructions | Near Agent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+    <main class="contact-page payment-page">
+        <header class="dashboard-header">
+            <a class="brand" href="payment.html" aria-label="Near Agent payment details">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="m3.5 10 8.5-7 8.5 7v10.5h-17V10Z" />
+                        <path d="M9 20.5v-7h6v7M2 10.5l10-8 10 8" />
+                    </svg>
+                </span>
+                <span>Near<span class="brand-accent">Agent</span></span>
+            </a>
+            <span class="header-label">PAYMENT INSTRUCTIONS</span>
+        </header>
+
+        <section class="contact-intro">
+            <p class="eyebrow">Application fee</p>
+            <h1>Complete your payment</h1>
+            <p>Review your payment details and follow the instructions for your selected platform.</p>
+        </section>
+
+        <aside class="preview-notice instructions-notice" aria-label="Payment notice">
+            <span class="notice-icon" aria-hidden="true">i</span>
+            <p><strong>No payment is processed or verified here.</strong> The amount shown is $75.00. No separate NearAgent transfer fee is added.</p>
+        </aside>
+
+        <p class="payment-data-error" id="payment-data-error" role="alert" hidden>
+            Payment details are unavailable. Please return to the payment form and enter your information.
+        </p>
+
+        <div class="payment-instructions-content" id="payment-instructions-content" hidden>
+            <section class="transfer-summary-card" aria-labelledby="summary-title">
+                <div class="summary-heading">
+                    <h2 id="summary-title">Payment summary</h2>
+                    <span class="summary-status">AWAITING PAYMENT</span>
+                </div>
+                <dl class="transfer-summary-list">
+                    <div>
+                        <dt>Recipient name</dt>
+                        <dd id="summary-name"></dd>
+                    </div>
+                    <div>
+                        <dt>Email address</dt>
+                        <dd id="summary-email"></dd>
+                    </div>
+                    <div>
+                        <dt>Phone number</dt>
+                        <dd id="summary-phone"></dd>
+                    </div>
+                    <div>
+                        <dt>Customer code</dt>
+                        <dd id="summary-code"></dd>
+                    </div>
+                    <div>
+                        <dt>Payment platform</dt>
+                        <dd id="summary-platform"></dd>
+                    </div>
+                    <div class="summary-total">
+                        <dt>Application fee</dt>
+                        <dd id="summary-amount">$75.00</dd>
+                    </div>
+                </dl>
+            </section>
+
+            <section class="instruction-card" id="agent-payment-instructions" aria-labelledby="agent-instructions-title" hidden>
+                <p class="instruction-eyebrow">Before you send payment</p>
+                <h2 id="agent-instructions-title">Ask your agent for the payment address</h2>
+                <p>For <strong id="selected-platform-name"></strong>, contact your agent to get and verify the correct payment address. Don’t send money to an address from an unverified source.</p>
+                <div class="agent-contact-options">
+                    <a class="ask-agent-link" id="ask-agent-link" href="https://wa.me/17653261904" target="_blank" rel="noopener noreferrer">
+                        Ask my agent on WhatsApp <span aria-hidden="true">↗</span>
+                    </a>
+                    <a class="ask-agent-sms-link" id="ask-agent-sms-link" href="sms:+17653261904">
+                        Ask my agent via text <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </section>
+
+            <section class="instruction-card bitcoin-instructions" id="bitcoin-payment-instructions" aria-labelledby="bitcoin-instructions-title" hidden>
+                <p class="instruction-eyebrow">Bitcoin payment</p>
+                <h2 id="bitcoin-instructions-title">Verify the wallet before sending</h2>
+                <p>Use the address below only after confirming it and the Bitcoin network with your agent.</p>
+                <div class="wallet-address-row">
+                    <input
+                        id="bitcoin-address"
+                        type="text"
+                        value="16eFPDy8KEKZrHUHsiSaiYfozgU31spPkN"
+                        aria-label="Bitcoin wallet address"
+                        readonly
+                        spellcheck="false"
+                    >
+                    <button class="copy-address-button" id="copy-address-button" type="button">Copy address</button>
+                </div>
+                <p class="wallet-warning">Bitcoin transfers cannot be reversed. Double-check every character before confirming a transfer.</p>
+                <div class="agent-contact-options">
+                    <a class="ask-agent-link" id="bitcoin-agent-whatsapp-link" href="https://wa.me/17653261904" target="_blank" rel="noopener noreferrer">
+                        Verify with agent on WhatsApp <span aria-hidden="true">↗</span>
+                    </a>
+                    <a class="ask-agent-sms-link" id="bitcoin-agent-sms-link" href="sms:+17653261904">
+                        Verify with agent by text <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+                <p class="wallet-copy-feedback" id="wallet-copy-feedback" aria-live="polite"></p>
+            </section>
+
+            <aside class="payment-confirm-warning">
+                <strong>Important:</strong> Don’t click “I’ve Paid” until you have actually sent the $75.00 application fee. Your agent must verify receipt; this page cannot confirm payment automatically.
+            </aside>
+            <a class="paid-notice-link" id="paid-notice-link" href="https://wa.me/17653261904" target="_blank" rel="noopener noreferrer">
+                I’ve Paid <span aria-hidden="true">↗</span>
+            </a>
+            <p class="paid-notice-note">This opens WhatsApp with a message for your agent. Review and send it to notify them; payment is not marked as verified.</p>
+        </div>
+
+        <a class="back-link" href="payment.html"><span aria-hidden="true">←</span> Back to payment details</a>
+        <footer class="contact-footer">NearAgent <span>·</span> Local expertise for wherever life takes you.</footer>
+    </main>
+    <script src="payment-instructions.js"></script>
+    <script src="wallet.js"></script>
+     <script src="chat.js"></script>
+</body>
+</html>

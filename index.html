@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f3f8f6">
+    <title>Near Agent | Find your local real estate expert</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="page">
+        <section class="welcome-card">
+            <a class="brand" href="index.html" aria-label="Near Agent home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="m3.5 10 8.5-7 8.5 7v10.5h-17V10Z" />
+                        <path d="M9 20.5v-7h6v7M2 10.5l10-8 10 8" />
+                    </svg>
+                </span>
+                <span>Near<span class="brand-accent">Agent</span></span>
+            </a>
+
+            <div class="intro">
+                <p class="eyebrow">Local knowledge. Better moves.</p>
+                <h1>Meet your nearest real estate agent.</h1>
+                <p class="subtitle">A trusted local expert can make your next move feel simpler. Let’s get started.</p>
+            </div>
+
+            <form id="welcome-form">
+                <label for="user-name">What should we call you?</label>
+                <input
+                    type="text"
+                    id="user-name"
+                    placeholder="Your name"
+                    autocomplete="name"
+                    maxlength="80"
+                    required
+                >
+                <button id="access-button" type="submit" disabled>
+                    Find my agent
+                    <span aria-hidden="true">→</span>
+                </button>
+                <p class="form-note">Your local property search starts here.</p>
+            </form>
+
+        </section>
+
+        <footer class="page-footer">A more personal way to find your property expert.</footer>
+
+    </main>
+
+    <script src="index.js"></script>
+     <script src="chat.js"></script>
+</body>
+</html>
