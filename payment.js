@@ -1,6 +1,5 @@
 const platformOptions = document.querySelectorAll('input[name="platform"]');
 const bitcoinWallet = document.getElementById("bitcoin-wallet");
-const copyFeedback = document.getElementById("wallet-copy-feedback");
 const paymentInputs = [
     document.getElementById("recipient-name"),
     document.getElementById("recipient-email"),
@@ -26,7 +25,9 @@ paymentInputs.forEach((input) => {
 platformOptions.forEach((option) => {
     option.addEventListener("change", () => {
         bitcoinWallet.hidden = option.value !== "bitcoin";
-        copyFeedback.textContent = "";
+        document.querySelectorAll(".wallet-copy-feedback").forEach((feedback) => {
+            feedback.textContent = "";
+        });
     });
 });
 
